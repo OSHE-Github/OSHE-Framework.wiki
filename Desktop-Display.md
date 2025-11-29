@@ -1,7 +1,22 @@
-Required Materials:
+**Required Materials**:
 1x [16x2LCD](https://www.amazon.com/Freenove-Display-Compatible-Arduino-Raspberry/dp/B0B76Z83Y4?dib=eyJ2IjoiMSJ9.KbkFF5Phxvs3jUkctMNx9NiRlKWTTvKY2YfXoPZsxP92r7TmNl8SCsABmIx2fF5eXsGRlKN_-6ORcEuDRv-fK4dk6orqDdyuJFMOkl3Y_TENRiC3A2n7w-C9AsUZisXArOGxp-g_93HlWp6ldrvAe5L1q9tVMY4sYlMJPD-1uPfSdR7Q0oRvB4Y9Y_PXoAmtYPNuTcihfORXimlpvYdLKC6aR1H3xmx11jqimY5P3E8.1VepMRx_wXfDvDX1ExDrOaPt8W3sIK52_hEmr9-vsxE&dib_tag=se&keywords=i2C%2BLCD&mfadid=adm&qid=1764116841&sr=8-5&th=1) <br />
 All 3 components of the housing <br />
 1x USB C Hub (USB 3.0 is ideal) <br />
 1x USB Type E to Type C adapter <br />
 1x USB to USB type E adapter <br />
-1x I2C Card or Micro controller to drive display <br />
+1x I2C adapter or Micro controller to drive display <br />
+4x M3x12 screws (I will revise this when I get to the lab on monday) <br />
+
+**Assembly instructions**
+1: Desolder the 4 pin connector from the LCD and solder some female or male header wires to the pads. Be careful of bridging. <br />
+2: Place the LCD in the middle portion of the case, and route the cables through the hole in the bottom, as well as the hole in the 3x2 tile. <br />
+3: Place the top part of the case on top of the LCD portion of the case. Post-process 3d prints as needed to make them fit. Every printer is different. <br />
+4: Connect your USB hub of choice to your USB-E to USB-C Connector, and secure it to the inside of the case. Make sure you can still plug in the connector to the motherboard. <br />
+5: Add the USB-C to USB-E adapter to your hub and plug the cable you unplugged into it. This will ensure that you don't lose an expansion port. Use a USB3 port for full speed. <br />
+6: Plug your I2C interface or microcontroller into any open port on the hub. <br />
+7: Plug your wires from the LCD into the correct pins for I2C on your board or I2C interface. This WILL differ between boards, so do your research on which pins are the default! <br />
+8: Assembly should be complete. Running the display depends on if you are running the I2C direct or Microcontroller COM based implementation. <br />
+
+**Running the program (I2C Direct)** <br />
+If you are using an I2C card or other MCP2221A based interface, use this <br />
+1: Download the script from our releases page <br />
