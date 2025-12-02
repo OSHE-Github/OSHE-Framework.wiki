@@ -6,6 +6,7 @@ All 3 components of the housing <br />
 1x USB to USB type E adapter <br />
 1x I2C adapter or Micro controller to drive display <br />
 4x M3x12 screws (I will revise this when I get to the lab on monday) <br />
+[Display zip file from our releases page](https://github.com/OSHE-Github/OSHE-Framework/releases)
 
 **Assembly instructions**
 1: Desolder the 4 pin connector from the LCD and solder some female or male header wires to the pads. Be careful of bridging. <br />
