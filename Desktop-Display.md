@@ -14,10 +14,18 @@ All 3 components of the housing <br />
 3: Place the top part of the case on top of the LCD portion of the case. Post-process 3d prints as needed to make them fit. Every printer is different. <br />
 4: Connect your USB hub of choice to your USB-E to USB-C Connector, and secure it to the inside of the case. Make sure you can still plug in the connector to the motherboard. <br />
 5: Add the USB-C to USB-E adapter to your hub and plug the cable you unplugged into it. This will ensure that you don't lose an expansion port. Use a USB3 port for full speed. <br />
-6: Plug your I2C interface or microcontroller into any open port on the hub. <br />
+6: Plug your I2C interface or Micro controller into any open port on the hub. <br />
 7: Plug your wires from the LCD into the correct pins for I2C on your board or I2C interface. This WILL differ between boards, so do your research on which pins are the default! <br />
-8: Assembly should be complete. Running the display depends on if you are running the I2C direct or Microcontroller COM based implementation. <br />
+8: Assembly should be complete. Running the display depends on if you are running the I2C direct or Micro controller COM based implementation. <br />
 
 **Running the program (I2C Direct)** <br />
 If you are using an I2C card or other MCP2221A based interface, use this <br />
-1: Download the script from our releases page <br />
+1: Go to CMD in admin, or the terminal and run "pip install -r requirements.txt" in the directory the scripts are unzipped to. <br />
+(if on linux, you WILL need to create a python virtual environment.) <br />
+2: Once the packages are installed, on Windows, run "python displayI2C.py" or on Linux, run "bash runI2C.sh" <br />
+
+**Running the program (Micro controller)** <br />
+If using the Micro controller based implementation, use this
+1: Go to CMD in admin, or the terminal and run "pip install -r requirements.txt" in the directory the scripts are unzipped to. <br />
+(if on linux, you WILL need to create a python virtual environment.) <br />
+2: Once the packages are installed, on Windows, run "python displayMicro.py" or on Linux, run "bash runMicro.sh" <br />
