@@ -9,9 +9,9 @@ All 3 components of the housing <br />
 [Display zip file from our releases page](https://github.com/OSHE-Github/OSHE-Framework/releases)
 
 **Assembly instructions**
-1: Desolder the 4 pin connector from the LCD and solder some female or male header wires to the pads. Be careful of bridging. <br />
-2: Place the LCD in the middle portion of the case, and route the cables through the hole in the bottom, as well as the hole in the 3x2 tile. <br />
-3: Place the top part of the case on top of the LCD portion of the case. Post-process 3d prints as needed to make them fit. Every printer is different. <br />
+1: Desolder the 4 pin connector from the LCD and solder wires to the holes. These will need to be routed through the case to the interior. Be careful of bridging. <br />
+2: Place the LCD in the middle portion of the display case, and route the cables through the hole in the bottom, as well as the hole in the 3x2 tile. <br />
+3: Place the top part of the case on top of the LCD portion of the case. Post-process 3d prints as needed to make them fit snugly. Every printer is different. <br />
 4: Connect your USB hub of choice to your USB-E to USB-C Connector, and secure it to the inside of the case. Make sure you can still plug in the connector to the motherboard. <br />
 5: Add the USB-C to USB-E adapter to your hub and plug the cable you unplugged into it. This will ensure that you don't lose an expansion port. Use a USB3 port for full speed. <br />
 6: Plug your I2C interface or Micro controller into any open port on the hub. <br />
