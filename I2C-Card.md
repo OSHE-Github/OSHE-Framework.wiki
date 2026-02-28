@@ -12,6 +12,7 @@ The I2C card lets you connect your framework device to the I2C interface as eith
 
 **Assembly Instructions** <br />
 1: Solder USB C Port to the pads labeled USB1, Use a fine tip soldering iron and a magnifying glass or microscope to inspect for bridging between contacts. Bridges may cause unwanted behavior or damage. <br />
+![20260210_154131](https://github.com/user-attachments/assets/0a7bd350-9a67-4862-87aa-b8588d04ed8b)<br />
 2: Line up the dot on the MCP2221A Package with the dot on the U1 Silkscreen, solder down a corner and then the rest of the pins. Kapton tape can be useful with this step. Inspect legs for bridges, as this can cause issues later on. <br />
 3: Solder a 0.22-0.47uF capacitor to C1 and C2, SMD is prefered, but thru hole can be used for C2. <br />
 4: If not using a switch, bridge the contacts on the back together to ensure I2C functionality. <br />
