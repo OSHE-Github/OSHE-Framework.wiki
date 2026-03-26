@@ -1,3 +1,6 @@
+**Important**
+Get the boards manufactured with Castellated edges. They are required for the boards to function correctly.
+
 **Parts** <br />
 Required Parts: <br />
 1x Top and bottom case for card <br />
