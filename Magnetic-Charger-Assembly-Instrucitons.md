@@ -3,3 +3,8 @@ Required Parts: <br />
 1x Top and bottom case for card <br />
 1x Magnetic charger board (Card Side) <br />
 1x Magnetic charger board (Cable Side) <br />
+2x SMBJ51ACT-ND TVS diode <br />
+2x ESD862DBZR TVS diode array <br />
+1x Pair of Magnetic connectors [Link](https://www.amazon.com/Magnetic-Connector-Pogopin-Through-Connectors/dp/B0CSX6F1K7?crid=3DBZ75528FBAB&dib=eyJ2IjoiMSJ9.xsAhQJcDUztLJ_KLMfXQZ4Fx-y_AeJsUmx8Nnc7bdwyTAHw8MavmgPkz6PorZJ-zZ8KRgjteq1e6w44eUp0BgddLqnXsoIuDAPdqqB4XX8P5wF25HBWq6x8akJkuuRnIzhYjw6WCyFDPEVt_IGZX-KEQutWNrGk27e2nsGZtowxEMwqodd5vfyW6RP1d4T-jAbo1ccagCrpGon6UTzd_LrmWW5bUldtnYY3xIrCxmos.2c27LvXyN6JtguGQYTkliD6mx3uAaEh2gpCejUlrtco&dib_tag=se&keywords=Magnetic%2Bconnector%2Bthin%2B5A&qid=1768167510&sprefix=magnetic%2Bconnector%2Bthin%2B5a%2Caps%2C114&sr=8-13&th=1) <br />
+1x DX07S016JA3R1500 USB C Receptacle <br />
+1x Molex 1054440001 USB C Plug <br />
