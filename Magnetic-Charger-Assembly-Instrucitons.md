@@ -18,3 +18,4 @@ Required Parts: <br />
 3: Solder the magnetic connector to both cards. Solder the connector so that both cards are face-up when properly connected, the connecotrs are NOT reversable. <br />
 4: Solder the SMBJ51ACT-ND Diode to D1 pads on the card and adapter PCB <br />
 5: Solder the ESD862DBZR Diode to the D2 pads on the card and adapter PCB <br />
+6: Check for shorts between any of the pins on the connector. <br />
