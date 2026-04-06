@@ -53,3 +53,8 @@ Windows Registry Editor Version 5.00
 8. You will receive a prompt asking if you want to allow the registry editor to make changes to your computer. Click "Yes" to continue.
 9. You should now see the updated name for the USB device in the Device Manager.
 
+### Auto Startup for Windows (WIP)
+You may want to make it so that your display automatically turns on with your PC. On windows this can be accomplished by doing the following:
+1. Press Windows Key + R to open the run command window
+2. In the popup window type shell:startup and click ok. This should open a folder named Startup
+3. Copy the provided python script into the folder and voila. This script should now run on start.
