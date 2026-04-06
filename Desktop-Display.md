@@ -31,3 +31,24 @@ If using the Micro controller based implementation, use this
 1: Go to CMD in admin, or the terminal and run "pip install -r requirements.txt" in the directory the scripts are unzipped to. <br />
 (if on linux, you WILL need to create a python virtual environment.) <br />
 2: Once the packages are installed, on Windows, run "python displayMicro.py" or on Linux, run "bash runMicro.sh" <br />
+
+###OLED Display Instructions
+
+### Renaming Controller in Windows
+You must rename the micro controller for the program to be able to detect your device. Follow these steps to do this on windows:
+1: Plug in the microcontroller to whichever device you will be using
+2: Open device manager, find the microcontroller under "WILL FILL IN LATER", and open its property window
+3: Select the details tab and in the property drop down select device instance path
+4: You should see a long string of numbers and letters in the "Value" field. Copy this string to your clipboard.
+5: Open Notepad or any other text editor, and copy the below into it adding in your string in the specified brackets.
+
+Windows Registry Editor Version 5.00
+
+[THE STRING YOU COPIED HERE]
+"FriendlyName"="OSHE Framework Desktop Display"
+
+6: Save the file with a .reg extension, such as "USBDeviceName.reg" ensuring you select "All Files" as the file type.
+7: Right-click on the file you just saved and select "Merge" from the context menu. You may have to click more options to see this.
+8: You will receive a prompt asking if you want to allow the registry editor to make changes to your computer. Click "Yes" to continue.
+9: You should now see the updated name for the USB device in the Device Manager.
+
