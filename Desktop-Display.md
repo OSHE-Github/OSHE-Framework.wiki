@@ -1,4 +1,4 @@
-### 16x2 Display Instructions
+# 16x2 Display Instructions
 
 **Required Materials**:
 1x [16x2LCD](https://www.amazon.com/Freenove-Display-Compatible-Arduino-Raspberry/dp/B0B76Z83Y4?dib=eyJ2IjoiMSJ9.KbkFF5Phxvs3jUkctMNx9NiRlKWTTvKY2YfXoPZsxP92r7TmNl8SCsABmIx2fF5eXsGRlKN_-6ORcEuDRv-fK4dk6orqDdyuJFMOkl3Y_TENRiC3A2n7w-C9AsUZisXArOGxp-g_93HlWp6ldrvAe5L1q9tVMY4sYlMJPD-1uPfSdR7Q0oRvB4Y9Y_PXoAmtYPNuTcihfORXimlpvYdLKC6aR1H3xmx11jqimY5P3E8.1VepMRx_wXfDvDX1ExDrOaPt8W3sIK52_hEmr9-vsxE&dib_tag=se&keywords=i2C%2BLCD&mfadid=adm&qid=1764116841&sr=8-5&th=1) <br />
@@ -32,23 +32,23 @@ If using the Micro controller based implementation, use this
 (if on linux, you WILL need to create a python virtual environment.) <br />
 2: Once the packages are installed, on Windows, run "python displayMicro.py" or on Linux, run "bash runMicro.sh" <br />
 
-###OLED Display Instructions
+# OLED Display Instructions
 
 ### Renaming Controller in Windows
 You must rename the micro controller for the program to be able to detect your device. Follow these steps to do this on windows:
-1: Plug in the microcontroller to whichever device you will be using
-2: Open device manager, find the microcontroller under "WILL FILL IN LATER", and open its property window
-3: Select the details tab and in the property drop down select device instance path
-4: You should see a long string of numbers and letters in the "Value" field. Copy this string to your clipboard.
-5: Open Notepad or any other text editor, and copy the below into it adding in your string in the specified brackets.
+1. Plug in the microcontroller to whichever device you will be using
+2. Open device manager, find the microcontroller under "WILL FILL IN LATER", and open its property window
+3. Select the details tab and in the property drop down select device instance path
+4. You should see a long string of numbers and letters in the "Value" field. Copy this string to your clipboard.
+5. Open Notepad or any other text editor, and copy the below into it adding in your string in the specified brackets.
 
 Windows Registry Editor Version 5.00
 
 [THE STRING YOU COPIED HERE]
 "FriendlyName"="OSHE Framework Desktop Display"
 
-6: Save the file with a .reg extension, such as "USBDeviceName.reg" ensuring you select "All Files" as the file type.
-7: Right-click on the file you just saved and select "Merge" from the context menu. You may have to click more options to see this.
-8: You will receive a prompt asking if you want to allow the registry editor to make changes to your computer. Click "Yes" to continue.
-9: You should now see the updated name for the USB device in the Device Manager.
+6. Save the file with a .reg extension, such as "USBDeviceName.reg" ensuring you select "All Files" as the file type.
+7. Right-click on the file you just saved and select "Merge" from the context menu. You may have to click more options to see this.
+8. You will receive a prompt asking if you want to allow the registry editor to make changes to your computer. Click "Yes" to continue.
+9. You should now see the updated name for the USB device in the Device Manager.
 
