@@ -45,6 +45,7 @@ You must rename the micro controller for the program to be able to detect your d
 Windows Registry Editor Version 5.00
 
 [THE STRING YOU COPIED HERE]
+
 "FriendlyName"="OSHE Framework Desktop Display"
 
 6. Save the file with a .reg extension, such as "USBDeviceName.reg" ensuring you select "All Files" as the file type.
