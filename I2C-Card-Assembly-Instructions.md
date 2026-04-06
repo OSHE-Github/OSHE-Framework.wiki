@@ -4,9 +4,9 @@ The I2C card lets you connect your framework device to the I2C interface as eith
 1x I2C Card PCB (Make sure to get it manufactured at 0.8mm thickness) <br />
 1x MCP2221A SOIP Chip
 1x Molex 105444 USB C Connector <br />
-1x 1206 5.1k Resistor
-1x 1206 0.47uF Capacitor
-1x 1206 0.22uF Capacitor
+1x 1206 5.1k Resistor <br />
+1x 1206 0.47uF Capacitor <br />
+1x 1206 0.22uF Capacitor <br />
 1-2x Right angle 2.54mm connectors (Male or Female) <br />
 1x 1206 Fuse (up to 3A) <br />
 1x Top and Bottom case for card.
