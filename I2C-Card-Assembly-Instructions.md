@@ -7,6 +7,7 @@ The I2C card lets you connect your framework device to the I2C interface as eith
 1x 1206 5.1k Resistor <br />
 1x 1206 0.47uF Capacitor <br />
 1x 1206 0.22uF Capacitor <br />
+1x 1206 10uF Capacitor<br />
 1-2x Right angle 2.54mm connectors (Male or Female) <br />
 1x 1206 Fuse (up to 3A) <br />
 1x Top and Bottom case for card.
