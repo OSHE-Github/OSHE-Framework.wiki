@@ -8,8 +8,9 @@ All 3 components of the housing of your choice <br />
 1x USB C Hub (USB 3.0 is ideal) <br />
 1x USB Type E to Type C adapter <br />
 1x USB to USB type E adapter <br />
-1x Adafruit TinyUSB Compatible microcontroller
-4x M3x12 screws (I will revise this when I get to the lab on monday) <br />
+1x Adafruit TinyUSB Compatible microcontroller (Preferably Pi Pico based)
+4x M3x12 screws (I2C LCD) <br />
+4x M2.5x8 screws (SPI OLED) <br />
 [Display zip file from our releases page](https://github.com/OSHE-Github/OSHE-Framework/releases)
 
 **Assembly instructions**
@@ -22,11 +23,8 @@ All 3 components of the housing of your choice <br />
 7: Plug your wires from the LCD into the correct pins for I2C on your board or I2C interface. This WILL differ between boards, so do your research on which pins are the default! <br />
 8: Assembly should be complete. Running the display depends on if you are running the I2C direct or Micro controller COM based implementation. <br />
 
-**Running the program (I2C Direct)** <br />
-If you are using an I2C card or other MCP2221A based interface, use this <br />
-1: Go to CMD in admin, or the terminal and run "pip install -r requirements.txt" in the directory the scripts are unzipped to. <br />
-(if on linux, you WILL need to create a python virtual environment.) <br />
-2: Once the packages are installed, on Windows, run "python displayI2C.py" or on Linux, run "bash runI2C.sh" <br />
+**Running the program (Linux)** <br />
+
 
 **Running the program (Micro controller)** <br />
 If using the Micro controller based implementation, use this
